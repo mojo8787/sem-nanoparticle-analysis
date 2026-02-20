@@ -1,0 +1,14 @@
+# Nanoparticle analysis – best-practice stack (HyperSpy + ParticleSpy)
+# Core EM/particle analysis
+hyperspy>=1.7
+particlespy>=0.6
+
+# Scientific stack (used by HyperSpy/ParticleSpy; pin for compatibility)
+numpy>=1.24
+scipy>=1.10
+scikit-image>=0.21
+matplotlib>=3.7
+pandas>=2.0
+
+# Optional: extra preprocessing
+opencv-python-headless>=4.8
